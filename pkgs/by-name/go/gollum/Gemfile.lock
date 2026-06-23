@@ -66,7 +66,7 @@ GEM
     mustache-sinatra (2.0.0)
       mustache (~> 1.0)
     mustermann (3.1.1)
-    nokogiri (1.19.3)
+    nokogiri (1.19.4)
       mini_portile2 (~> 2.8.2)
       racc (~> 1.4)
     octicons (19.25.0)
